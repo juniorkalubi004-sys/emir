@@ -5,7 +5,7 @@ const app = express();
 const PORT = 3000;
 
 // Utiliser la clé depuis les variables d'environnement pour plus de sécurité
-const OLLAMA_API_KEY = 'b01aa9946169408f975614bcaf3940bd.1-z0NEinUQaqTGFEgXZefC4M';
+const OLLAMA_API_KEY = 'dca4ffa09e6e41449cf0946b486fd8e8.YGfQN04GQcIzPSuZlSyKYm54';
 
 app.use(express.json());
 app.use(express.static(__dirname)); // Pour index.html
